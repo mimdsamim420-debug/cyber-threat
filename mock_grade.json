@@ -1,0 +1,82 @@
+{
+  "test_id": "demo",
+  "candidate_name": "Sample Candidate (Demo Report)",
+  "role_title": "Junior SOC Analyst",
+  "overall_score": 64,
+  "integrity_score": 72,
+  "integrity_level": "Minor Flags",
+  "verdict": "Proceed to Interview",
+  "time_taken_seconds": 1487,
+  "domain_breakdown": [
+    {
+      "domain": "Incident Response & Forensics",
+      "score_percent": 50,
+      "questions_total": 2,
+      "graded_type": "mcq",
+      "recommended_lab": {
+        "lab_id": "LAB-301",
+        "lab_name": "Incident Response & Memory Forensics with Volatility"
+      }
+    },
+    {
+      "domain": "SIEM & Log Analysis",
+      "score_percent": 50,
+      "questions_total": 2,
+      "graded_type": "mcq",
+      "recommended_lab": {
+        "lab_id": "LAB-202",
+        "lab_name": "SOC Operations: SIEM Log Analysis & Threat Hunting"
+      }
+    },
+    {
+      "domain": "Web Application Security",
+      "score_percent": 50,
+      "questions_total": 2,
+      "graded_type": "mcq",
+      "recommended_lab": {
+        "lab_id": "LAB-201",
+        "lab_name": "Web App Pentesting: SQLi & Cross-Site Scripting"
+      }
+    },
+    {
+      "domain": "Applied Reasoning & Communication",
+      "score_percent": 60,
+      "questions_total": 2,
+      "graded_type": "short_answer"
+    },
+    {
+      "domain": "Phishing & Email Analysis",
+      "score_percent": 100,
+      "questions_total": 2,
+      "graded_type": "mcq"
+    },
+    {
+      "domain": "Networking & Protocols",
+      "score_percent": 100,
+      "questions_total": 2,
+      "graded_type": "mcq"
+    },
+    {
+      "domain": "Linux & Systems",
+      "score_percent": 100,
+      "questions_total": 2,
+      "graded_type": "mcq"
+    }
+  ],
+  "integrity_warnings": [
+    "Candidate switched away from the test tab 2 time(s).",
+    "Paste detected 1 time(s) in free-text answers.",
+    "No question-copy attempts detected."
+  ],
+  "integrity_raw": {
+    "tab_switch_count": 2,
+    "tab_switch_log": ["00:04:12", "00:18:47"],
+    "paste_count": 1,
+    "paste_log": [
+      { "question_id": "q13", "timestamp": "00:11:03", "char_count": 214 }
+    ],
+    "copy_attempt_count": 0,
+    "time_taken_seconds": 1487,
+    "auto_submitted": false
+  }
+}

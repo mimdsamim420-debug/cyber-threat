@@ -1,0 +1,119 @@
+{
+  "test_id": "mock",
+  "role": "Junior SOC Analyst",
+  "duration_minutes": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "domain": "Networking & Protocols",
+      "type": "mcq",
+      "question": "Which protocol operates at Layer 3 of the OSI model and is responsible for logical addressing and routing?",
+      "options": ["TCP", "IP", "ARP", "HTTP"],
+      "answer": "IP"
+    },
+    {
+      "id": "q2",
+      "domain": "Networking & Protocols",
+      "type": "mcq",
+      "question": "A packet capture shows repeated SYN packets to port 22 from a single external IP with no completed handshake. This traffic pattern most likely indicates:",
+      "options": ["A normal SSH login", "A port scan / SYN scan", "DNS tunneling", "A completed TCP handshake"],
+      "answer": "A port scan / SYN scan"
+    },
+    {
+      "id": "q3",
+      "domain": "Linux & Systems",
+      "type": "mcq",
+      "question": "Which command shows currently listening network ports and the process bound to each on a Linux host?",
+      "options": ["ps aux", "netstat -tulnp", "chmod 755", "ls -la"],
+      "answer": "netstat -tulnp"
+    },
+    {
+      "id": "q4",
+      "domain": "Linux & Systems",
+      "type": "mcq",
+      "question": "You need to view the last 50 lines of /var/log/auth.log and keep following new entries in real time. Which command does this?",
+      "options": ["cat /var/log/auth.log", "head -n 50 /var/log/auth.log", "tail -n 50 -f /var/log/auth.log", "grep 50 /var/log/auth.log"],
+      "answer": "tail -n 50 -f /var/log/auth.log"
+    },
+    {
+      "id": "q5",
+      "domain": "SIEM & Log Analysis",
+      "type": "mcq",
+      "question": "In a SIEM, a 'correlation rule' is best described as:",
+      "options": ["A single raw log line", "Logic that links multiple related events into one higher-confidence alert", "A firewall ACL entry", "A scheduled backup job"],
+      "answer": "Logic that links multiple related events into one higher-confidence alert"
+    },
+    {
+      "id": "q6",
+      "domain": "SIEM & Log Analysis",
+      "type": "mcq",
+      "question": "An analyst sees 500 failed logins for one account in 2 minutes, followed by one successful login. This pattern is most consistent with:",
+      "options": ["Normal user behavior", "A brute-force / credential-stuffing attack followed by a compromise", "A routine software update", "A DNS misconfiguration"],
+      "answer": "A brute-force / credential-stuffing attack followed by a compromise"
+    },
+    {
+      "id": "q7",
+      "domain": "Phishing & Email Analysis",
+      "type": "mcq",
+      "question": "Which email header field is most useful for tracing the true originating mail server of a suspicious message?",
+      "options": ["Subject", "Received", "To", "Date"],
+      "answer": "Received"
+    },
+    {
+      "id": "q8",
+      "domain": "Phishing & Email Analysis",
+      "type": "mcq",
+      "question": "A phishing email states: 'Your account will be suspended in 1 hour — click here now.' This technique primarily exploits:",
+      "options": ["Load balancing", "Urgency / fear to bypass careful judgment", "Email encryption", "Server redundancy"],
+      "answer": "Urgency / fear to bypass careful judgment"
+    },
+    {
+      "id": "q9",
+      "domain": "Web Application Security",
+      "type": "mcq",
+      "question": "A login form can be bypassed by entering ' OR '1'='1 into the username field. This is an example of:",
+      "options": ["Cross-Site Scripting (XSS)", "SQL Injection", "Directory Traversal", "Cross-Site Request Forgery (CSRF)"],
+      "answer": "SQL Injection"
+    },
+    {
+      "id": "q10",
+      "domain": "Web Application Security",
+      "type": "mcq",
+      "question": "Which of the following best mitigates stored Cross-Site Scripting (XSS)?",
+      "options": ["Disabling HTTPS", "Output encoding / sanitizing user input before rendering it", "Increasing the session timeout", "Using GET instead of POST for forms"],
+      "answer": "Output encoding / sanitizing user input before rendering it"
+    },
+    {
+      "id": "q11",
+      "domain": "Incident Response & Forensics",
+      "type": "mcq",
+      "question": "Which order best reflects the standard 'order of volatility' for evidence collection during incident response?",
+      "options": ["Hard disk first, then RAM, then network state", "RAM and network state first, then disk, then archived logs", "Archived backups first, then RAM", "Collection order does not matter"],
+      "answer": "RAM and network state first, then disk, then archived logs"
+    },
+    {
+      "id": "q12",
+      "domain": "Incident Response & Forensics",
+      "type": "mcq",
+      "question": "The tool 'Volatility' is primarily used for:",
+      "options": ["Editing PDF documents", "Analyzing RAM memory dumps for forensic artifacts", "Scanning open network ports", "Managing firewall rules"],
+      "answer": "Analyzing RAM memory dumps for forensic artifacts"
+    },
+    {
+      "id": "q13",
+      "domain": "Applied Reasoning & Communication",
+      "type": "short_answer",
+      "question": "In 2–3 sentences: how would you triage a SOC alert for 'multiple failed logins followed by one success' before deciding whether to escalate it?",
+      "placeholder": "Explain your triage steps in your own words...",
+      "keywords": ["ip", "geolocation", "user", "vpn", "brute", "escalate", "lock", "mfa", "verify", "location", "confirm"]
+    },
+    {
+      "id": "q14",
+      "domain": "Applied Reasoning & Communication",
+      "type": "short_answer",
+      "question": "In 2–3 sentences: what is the difference between a false positive and a true positive in SOC alerting, and why does the distinction matter?",
+      "placeholder": "Explain the difference and why it matters...",
+      "keywords": ["false positive", "true positive", "real threat", "tuning", "noise", "alert fatigue", "benign"]
+    }
+  ]
+}
